@@ -1,0 +1,25 @@
+# Compiled objects
+*.o
+*.so
+*.a
+
+# Executables
+student_record_management
+*.out
+
+# Data files
+data/students.txt
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Makefile artifacts
+*.d
