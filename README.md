@@ -34,7 +34,7 @@ student-record-management
 
 1. Clone the repository:
    ```
-   git clone <repository-url>
+   git clone <https://github.com/FR-Rithik/Student-Record-Management-System>
    ```
 2. Navigate to the project directory:
    ```
@@ -56,7 +56,3 @@ student-record-management
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a pull request or open an issue for any suggestions or improvements.
-
-## License
-
-This project is licensed under the MIT License. See the LICENSE file for details.
